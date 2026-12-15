@@ -1,35 +1,30 @@
 # Nguyễn Công Minh
 
-Artificial Intelligence student at FPT University, based in Vietnam, working toward research. I build ML/DL from the underlying math, and I'm moving toward self-improving RL agents and agentic systems. Most of my shipped work is in Gomoku/Renju: protocol libraries, tournament automation, and full-stack apps. Each project exists to practice one specific engineering skill.
+I study Artificial Intelligence at FPT University in Vietnam. I want to research **model compression** and **efficient neural architectures**.
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=nguyencongminh090&label=Profile%20views&color=1C1917&style=flat" alt="Profile views" />
-  <a href="https://orcid.org/0009-0009-6348-0359"><img src="https://img.shields.io/badge/ORCID-0009--0009--6348--0359-A6CE39?logo=orcid&logoColor=white" alt="ORCID" /></a>
-</p>
+## Research interests
 
-## What I work on
+**Given a fixed memory budget, when should I compress a trained model and when should I design a smaller one from scratch?**
 
-- **ML & DL fundamentals.** I implement algorithms from the underlying math instead of calling a library, and design the OOP architecture myself.
-- **Agents & automation.** I build agents that observe, decide, and act without a human in the loop, and I'm moving toward self-improving RL and agentic systems.
-- **Full-stack, AI-assisted.** I ship complete web apps and use AI coding tools as part of the build process.
+I’d like to compare both approaches on the same device, measuring accuracy, peak memory use, and inference latency. Two questions guide my reading.
 
-## Featured projects
+- **Model compression** — How much accuracy can knowledge distillation recover after pruning and quantization?
+- **Efficient architectures** — When does limiting attention to nearby tokens make a Transformer faster, and what does it lose on tasks that depend on distant context?
 
-Each project below was built to practice one specific skill:
+## Research & learning projects
 
-| Project | Skill it demonstrates |
-|---|---|
-| [**BasicML**](https://github.com/nguyencongminh090/BasicML) | Software architecture: I designed the OOP structure for the whole project, and built the ML from the underlying math rather than library calls. |
-| [**RefereeManagerBot**](https://github.com/nguyencongminh090/RefereeManagerBot) | Automation and agent-building: Selenium-driven bots that observe live Gomoku matches on PlayOk and handle scoring and refereeing without a human in the loop. |
-| [**gomoku-vn — Play3CR**](https://github.com/nguyencongminh090/gomoku-vn) | Full-stack web build (Express, Socket.IO, Vite) with custom real-time game mechanics, developed using AI-assisted workflows (Claude) alongside a Jest/Playwright test suite. |
-| [**PyGomo**](https://github.com/nguyencongminh090/PyGomo) | API and library design: a Python interface over the Gomocup protocol, published on PyPI as `pygomo-lib`. |
+### [BasicML](https://github.com/nguyencongminh090/BasicML)
 
-## Tech
+I built BasicML to understand how machine learning algorithms work. I started with the equations, implemented the algorithms from scratch, and designed the classes that organize the code.
 
-`Python` · `JavaScript / Node.js` · `Express` · `Socket.IO` · `Selenium` · `Jest` · `Playwright` · `Git`
+## Beyond research
 
-## Contact
+My interest in **Gomoku and Renju** has led me to build tools for players, engine developers, and tournament organizers.
 
-- Blog: [nguyencongminh090.github.io](https://nguyencongminh090.github.io)
-- Email: nguyencongminh050@gmail.com
-- ORCID: [0009-0009-6348-0359](https://orcid.org/0009-0009-6348-0359)
+- [Play3CR](https://github.com/nguyencongminh090/gomoku-vn) lets players compete in real time on the web.
+- [PyGomo](https://github.com/nguyencongminh090/PyGomo) connects Python programs to Gomocup engines. It’s available on PyPI as `pygomo-lib`.
+- [RefereeManagerBot](https://github.com/nguyencongminh090/RefereeManagerBot) referees live matches on PlayOK and tracks scores automatically.
+
+## Connect
+
+[Blog](https://nguyencongminh090.github.io) · [Email](mailto:nguyencongminh050@gmail.com) · [ORCID](https://orcid.org/0009-0009-6348-0359)
